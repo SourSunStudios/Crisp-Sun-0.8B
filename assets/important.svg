@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="96" viewBox="0 0 830 96" role="img" aria-label="Important. This is a small model. Expect wrong clicks, give it short, single tasks, and watch what it does. Do not use it for anything you cannot undo." font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="4" height="96" fill="#e9b716"/>
+<g fill="none" stroke="#e9b716" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14h14v11h-8l-4 4v-4h-2z"/><path d="M27 17v3M27 22.6v.1" stroke-linecap="round"/></g>
+<text x="42" y="25" font-size="14" font-weight="600" fill="#e9b716">Important</text>
+<text x="18" y="56" font-size="14" fill="#848d97">This is a small model. Expect wrong clicks, give it short, single tasks, and watch what it does. Do</text>
+<text x="18" y="78" font-size="14" fill="#848d97">not use it for anything you cannot undo.</text>
+</svg>

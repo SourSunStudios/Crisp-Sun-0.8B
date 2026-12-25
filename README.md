@@ -22,8 +22,7 @@ llama-server -m Qwen3.5-0.8B-Q4_K_M.gguf --mmproj mmproj-F16.gguf
 | `Qwen3.5-0.8B-Q4_K_M.gguf` | the model, 4-bit (Q4_K_M) | 533 MB |
 | `mmproj-F16.gguf` | lets it read screenshots | 205 MB |
 
-> [!IMPORTANT]
-> This is a small model. Expect wrong clicks, give it short, single tasks, and watch what it does. Do not use it for anything you cannot undo.
+<img src="assets/important.svg" width="830" alt="Important. This is a small model. Expect wrong clicks, give it short, single tasks, and watch what it does. Do not use it for anything you cannot undo.">
 
 ## Speed
 
